@@ -1,0 +1,95 @@
+2026-07-02T22:00:24.6921059+02:00 HTTP server uspešno pokrenut na portu 5050.
+2026-07-02T22:00:32.4213588+02:00 [16b83d0a] Primljen zahtev za Video ID: '' sa adrese: [::1]:55185
+2026-07-02T22:00:32.4218342+02:00 [16b83d0a] Greška pri obradi: Prosleđen je prazan ili nevalidan Video ID.
+2026-07-02T22:00:55.1982983+02:00 [Rx Tok] Emitujem 50 komentara za Video ID: Ks-_Mh1QhMc ka Akka sistemu.
+2026-07-02T22:00:55.1992740+02:00 [Rx Tok] Emitujem 50 komentara za Video ID: dQw4w9WgXcQ ka Akka sistemu.
+2026-07-02T22:01:19.7509455+02:00 [04397f74] Primljen zahtev za Video ID: 'dQw4w9WgXcQ' sa adrese: [::1]:55185
+2026-07-02T22:01:19.7870160+02:00 [04397f74] Zahtev uspešno obrađen. Vraćeno 48 komentara i 48 entiteta za Video ID: dQw4w9WgXcQ
+2026-07-02T22:01:19.9369780+02:00 [93e7ee44] Primljen zahtev za Video ID: '' sa adrese: [::1]:55185
+2026-07-02T22:01:19.9373512+02:00 [93e7ee44] Greška pri obradi: Prosleđen je prazan ili nevalidan Video ID.
+2026-07-02T22:01:24.7938346+02:00 [Rx Tok] Emitujem 50 komentara za Video ID: dQw4w9WgXcQ ka Akka sistemu.
+2026-07-02T22:01:24.8955264+02:00 [Rx Tok] Emitujem 50 komentara za Video ID: Ks-_Mh1QhMc ka Akka sistemu.
+2026-07-02T22:01:54.8111896+02:00 [Rx Tok] Emitujem 50 komentara za Video ID: dQw4w9WgXcQ ka Akka sistemu.
+2026-07-02T22:01:54.8253400+02:00 [Rx Tok] Emitujem 50 komentara za Video ID: Ks-_Mh1QhMc ka Akka sistemu.
+2026-07-02T22:02:09.7384213+02:00 [69e44e35] Primljen zahtev za Video ID: 'kod_koji_ne_postoji' sa adrese: [::1]:55243
+2026-07-02T22:02:09.7398589+02:00 [69e44e35] Zahtev uspešno obrađen. Vraćeno 0 komentara i 0 entiteta za Video ID: kod_koji_ne_postoji
+2026-07-02T22:02:09.8236596+02:00 [54ab369d] Primljen zahtev za Video ID: '' sa adrese: [::1]:55243
+2026-07-02T22:02:09.8242054+02:00 [54ab369d] Greška pri obradi: Prosleđen je prazan ili nevalidan Video ID.
+2026-07-02T22:02:19.8745828+02:00 [3313c9a0] Primljen zahtev za Video ID: 'kod_koji_ne_postoji' sa adrese: [::1]:55243
+2026-07-02T22:02:19.8753740+02:00 [3313c9a0] Zahtev uspešno obrađen. Vraćeno 0 komentara i 0 entiteta za Video ID: kod_koji_ne_postoji
+2026-07-02T22:02:19.9334740+02:00 [19898ab3] Primljen zahtev za Video ID: '' sa adrese: [::1]:55243
+2026-07-02T22:02:19.9337909+02:00 [19898ab3] Greška pri obradi: Prosleđen je prazan ili nevalidan Video ID.
+2026-07-02T22:02:20.5319964+02:00 [513adc21] Primljen zahtev za Video ID: 'kod_koji_ne_postoji' sa adrese: [::1]:55243
+2026-07-02T22:02:20.5329634+02:00 [513adc21] Zahtev uspešno obrađen. Vraćeno 0 komentara i 0 entiteta za Video ID: kod_koji_ne_postoji
+2026-07-02T22:02:20.5717024+02:00 [41934fc7] Primljen zahtev za Video ID: '' sa adrese: [::1]:55243
+2026-07-02T22:02:20.5720710+02:00 [41934fc7] Greška pri obradi: Prosleđen je prazan ili nevalidan Video ID.
+2026-07-02T22:02:20.7323176+02:00 [e30866c7] Primljen zahtev za Video ID: 'kod_koji_ne_postoji' sa adrese: [::1]:55243
+2026-07-02T22:02:20.7331279+02:00 [e30866c7] Zahtev uspešno obrađen. Vraćeno 0 komentara i 0 entiteta za Video ID: kod_koji_ne_postoji
+2026-07-02T22:02:20.7882121+02:00 [b0bca7be] Primljen zahtev za Video ID: '' sa adrese: [::1]:55243
+2026-07-02T22:02:20.7894315+02:00 [b0bca7be] Greška pri obradi: Prosleđen je prazan ili nevalidan Video ID.
+2026-07-02T22:02:20.8871693+02:00 [57ff828e] Primljen zahtev za Video ID: 'kod_koji_ne_postoji' sa adrese: [::1]:55243
+2026-07-02T22:02:20.8880424+02:00 [57ff828e] Zahtev uspešno obrađen. Vraćeno 0 komentara i 0 entiteta za Video ID: kod_koji_ne_postoji
+2026-07-02T22:02:20.9313158+02:00 [73dd61cc] Primljen zahtev za Video ID: '' sa adrese: [::1]:55243
+2026-07-02T22:02:20.9323051+02:00 [73dd61cc] Greška pri obradi: Prosleđen je prazan ili nevalidan Video ID.
+2026-07-02T22:02:21.0464955+02:00 [b3cb7998] Primljen zahtev za Video ID: 'kod_koji_ne_postoji' sa adrese: [::1]:55243
+2026-07-02T22:02:21.0474774+02:00 [b3cb7998] Zahtev uspešno obrađen. Vraćeno 0 komentara i 0 entiteta za Video ID: kod_koji_ne_postoji
+2026-07-02T22:02:21.1016526+02:00 [7f23662b] Primljen zahtev za Video ID: '' sa adrese: [::1]:55243
+2026-07-02T22:02:21.1020881+02:00 [7f23662b] Greška pri obradi: Prosleđen je prazan ili nevalidan Video ID.
+2026-07-02T22:02:24.7761009+02:00 [Rx Tok] Emitujem 50 komentara za Video ID: Ks-_Mh1QhMc ka Akka sistemu.
+2026-07-02T22:02:24.8303738+02:00 [Rx Tok] Emitujem 50 komentara za Video ID: dQw4w9WgXcQ ka Akka sistemu.
+2026-07-02T22:02:54.7735619+02:00 [Rx Tok] Emitujem 50 komentara za Video ID: Ks-_Mh1QhMc ka Akka sistemu.
+2026-07-02T22:02:54.8030048+02:00 [Rx Tok] Emitujem 50 komentara za Video ID: dQw4w9WgXcQ ka Akka sistemu.
+2026-07-02T22:03:14.8009362+02:00 [5afbd740] Primljen zahtev za Video ID: 'wdEY_i8yEoE' sa adrese: [::1]:55243
+2026-07-02T22:03:14.8019598+02:00 [5afbd740] Zahtev uspešno obrađen. Vraćeno 0 komentara i 0 entiteta za Video ID: wdEY_i8yEoE
+2026-07-02T22:03:14.8774480+02:00 [ddb12c2d] Primljen zahtev za Video ID: '' sa adrese: [::1]:55243
+2026-07-02T22:03:14.8778522+02:00 [ddb12c2d] Greška pri obradi: Prosleđen je prazan ili nevalidan Video ID.
+2026-07-02T22:03:24.7672027+02:00 [Rx Tok] Emitujem 50 komentara za Video ID: dQw4w9WgXcQ ka Akka sistemu.
+2026-07-02T22:03:24.7842620+02:00 [Rx Tok] Emitujem 50 komentara za Video ID: Ks-_Mh1QhMc ka Akka sistemu.
+2026-07-02T22:03:42.0566280+02:00 [89e0ed08] Primljen zahtev za Video ID: 'wdEY_i8yEoE' sa adrese: [::1]:55243
+2026-07-02T22:03:42.0574193+02:00 [89e0ed08] Zahtev uspešno obrađen. Vraćeno 0 komentara i 0 entiteta za Video ID: wdEY_i8yEoE
+2026-07-02T22:03:42.1163837+02:00 [cd31c4b4] Primljen zahtev za Video ID: '' sa adrese: [::1]:55243
+2026-07-02T22:03:42.1167958+02:00 [cd31c4b4] Greška pri obradi: Prosleđen je prazan ili nevalidan Video ID.
+2026-07-02T22:03:54.7947719+02:00 [Rx Tok] Emitujem 50 komentara za Video ID: Ks-_Mh1QhMc ka Akka sistemu.
+2026-07-02T22:03:54.8632976+02:00 [Rx Tok] Emitujem 50 komentara za Video ID: dQw4w9WgXcQ ka Akka sistemu.
+2026-07-02T22:04:18.2516885+02:00 [8336bf14] Primljen zahtev za Video ID: 'dQw4w9WgXcQ' sa adrese: [::1]:55243
+2026-07-02T22:04:18.2564917+02:00 [8336bf14] Zahtev uspešno obrađen. Vraćeno 48 komentara i 48 entiteta za Video ID: dQw4w9WgXcQ
+2026-07-02T22:04:18.3861357+02:00 [80922c29] Primljen zahtev za Video ID: '' sa adrese: [::1]:55243
+2026-07-02T22:04:18.3891918+02:00 [80922c29] Greška pri obradi: Prosleđen je prazan ili nevalidan Video ID.
+2026-07-02T22:04:24.8107655+02:00 [Rx Tok] Emitujem 50 komentara za Video ID: Ks-_Mh1QhMc ka Akka sistemu.
+2026-07-02T22:04:24.8370089+02:00 [Rx Tok] Emitujem 50 komentara za Video ID: dQw4w9WgXcQ ka Akka sistemu.
+2026-07-02T22:04:49.1532574+02:00 [f4a47a05] Primljen zahtev za Video ID: 'RgKAFK5djSk' sa adrese: [::1]:55243
+2026-07-02T22:04:49.1583797+02:00 [f4a47a05] Zahtev uspešno obrađen. Vraćeno 0 komentara i 0 entiteta za Video ID: RgKAFK5djSk
+2026-07-02T22:04:49.2321599+02:00 [2eb60302] Primljen zahtev za Video ID: '' sa adrese: [::1]:55243
+2026-07-02T22:04:49.2325211+02:00 [2eb60302] Greška pri obradi: Prosleđen je prazan ili nevalidan Video ID.
+2026-07-02T22:04:54.7716653+02:00 [Rx Tok] Emitujem 50 komentara za Video ID: Ks-_Mh1QhMc ka Akka sistemu.
+2026-07-02T22:04:54.7807904+02:00 [Rx Tok] Emitujem 50 komentara za Video ID: dQw4w9WgXcQ ka Akka sistemu.
+2026-07-02T22:05:24.4984886+02:00 [c77a21f3] Primljen zahtev za Video ID: 'RgKAFK5djSk' sa adrese: [::1]:55243
+2026-07-02T22:05:24.5034401+02:00 [c77a21f3] Zahtev uspešno obrađen. Vraćeno 0 komentara i 0 entiteta za Video ID: RgKAFK5djSk
+2026-07-02T22:05:24.5730928+02:00 [25b8bb95] Primljen zahtev za Video ID: '' sa adrese: [::1]:55243
+2026-07-02T22:05:24.5734371+02:00 [25b8bb95] Greška pri obradi: Prosleđen je prazan ili nevalidan Video ID.
+2026-07-02T22:05:24.7829885+02:00 [Rx Tok] Emitujem 50 komentara za Video ID: dQw4w9WgXcQ ka Akka sistemu.
+2026-07-02T22:05:24.8317442+02:00 [Rx Tok] Emitujem 50 komentara za Video ID: Ks-_Mh1QhMc ka Akka sistemu.
+2026-07-02T22:05:25.9054417+02:00 [05937d09] Primljen zahtev za Video ID: 'RgKAFK5djSk' sa adrese: [::1]:55243
+2026-07-02T22:05:25.9062257+02:00 [05937d09] Zahtev uspešno obrađen. Vraćeno 0 komentara i 0 entiteta za Video ID: RgKAFK5djSk
+2026-07-02T22:05:25.9608627+02:00 [32c4904d] Primljen zahtev za Video ID: '' sa adrese: [::1]:55243
+2026-07-02T22:05:25.9611847+02:00 [32c4904d] Greška pri obradi: Prosleđen je prazan ili nevalidan Video ID.
+2026-07-02T22:05:36.3506680+02:00 [6f40c92e] Primljen zahtev za Video ID: 'RgKAFK5djSk' sa adrese: [::1]:55243
+2026-07-02T22:05:36.3513533+02:00 [6f40c92e] Zahtev uspešno obrađen. Vraćeno 0 komentara i 0 entiteta za Video ID: RgKAFK5djSk
+2026-07-02T22:05:36.4126794+02:00 [00d56390] Primljen zahtev za Video ID: '' sa adrese: [::1]:55243
+2026-07-02T22:05:36.4130901+02:00 [00d56390] Greška pri obradi: Prosleđen je prazan ili nevalidan Video ID.
+2026-07-02T22:05:36.7443988+02:00 [3a586ade] Primljen zahtev za Video ID: 'RgKAFK5djSk' sa adrese: [::1]:55243
+2026-07-02T22:05:36.7452890+02:00 [3a586ade] Zahtev uspešno obrađen. Vraćeno 0 komentara i 0 entiteta za Video ID: RgKAFK5djSk
+2026-07-02T22:05:36.8018640+02:00 [9bed9b68] Primljen zahtev za Video ID: '' sa adrese: [::1]:55243
+2026-07-02T22:05:36.8021762+02:00 [9bed9b68] Greška pri obradi: Prosleđen je prazan ili nevalidan Video ID.
+2026-07-02T22:05:37.6668814+02:00 [02d54bef] Primljen zahtev za Video ID: 'RgKAFK5djSk' sa adrese: [::1]:55243
+2026-07-02T22:05:37.6676708+02:00 [02d54bef] Zahtev uspešno obrađen. Vraćeno 0 komentara i 0 entiteta za Video ID: RgKAFK5djSk
+2026-07-02T22:05:37.7034584+02:00 [853fb84f] Primljen zahtev za Video ID: '' sa adrese: [::1]:55243
+2026-07-02T22:05:37.7038336+02:00 [853fb84f] Greška pri obradi: Prosleđen je prazan ili nevalidan Video ID.
+2026-07-02T22:05:54.7715332+02:00 [Rx Tok] Emitujem 50 komentara za Video ID: Ks-_Mh1QhMc ka Akka sistemu.
+2026-07-02T22:05:54.7792806+02:00 [Rx Tok] Emitujem 50 komentara za Video ID: dQw4w9WgXcQ ka Akka sistemu.
+2026-07-02T22:06:21.3694232+02:00 [00ed8261] Primljen zahtev za Video ID: 'RgKAFK5djSk' sa adrese: [::1]:55243
+2026-07-02T22:06:21.3727197+02:00 [00ed8261] Zahtev uspešno obrađen. Vraćeno 0 komentara i 0 entiteta za Video ID: RgKAFK5djSk
+2026-07-02T22:06:21.4349779+02:00 [158de333] Primljen zahtev za Video ID: '' sa adrese: [::1]:55243
+2026-07-02T22:06:21.4352825+02:00 [158de333] Greška pri obradi: Prosleđen je prazan ili nevalidan Video ID.
+2026-07-02T22:06:24.7711723+02:00 [Rx Tok] Emitujem 50 komentara za Video ID: dQw4w9WgXcQ ka Akka sistemu.
+2026-07-02T22:06:24.7982451+02:00 [Rx Tok] Emitujem 50 komentara za Video ID: Ks-_Mh1QhMc ka Akka sistemu.

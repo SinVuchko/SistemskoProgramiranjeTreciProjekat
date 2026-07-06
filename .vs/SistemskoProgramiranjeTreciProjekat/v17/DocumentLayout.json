@@ -1,0 +1,194 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\vukzi\\source\\repos\\SistemskoProgramiranjeTreciProjekat\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{65090CA2-82EE-4BBF-9D89-B3782515C389}|SistemskoProgramiranjeTreciProjekat.csproj|C:\\Users\\vukzi\\source\\repos\\SistemskoProgramiranjeTreciProjekat\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65090CA2-82EE-4BBF-9D89-B3782515C389}|SistemskoProgramiranjeTreciProjekat.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65090CA2-82EE-4BBF-9D89-B3782515C389}|SistemskoProgramiranjeTreciProjekat.csproj|C:\\Users\\vukzi\\source\\repos\\SistemskoProgramiranjeTreciProjekat\\actors\\videoactor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65090CA2-82EE-4BBF-9D89-B3782515C389}|SistemskoProgramiranjeTreciProjekat.csproj|solutionrelative:actors\\videoactor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65090CA2-82EE-4BBF-9D89-B3782515C389}|SistemskoProgramiranjeTreciProjekat.csproj|C:\\Users\\vukzi\\source\\repos\\SistemskoProgramiranjeTreciProjekat\\actors\\videomanageractor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65090CA2-82EE-4BBF-9D89-B3782515C389}|SistemskoProgramiranjeTreciProjekat.csproj|solutionrelative:actors\\videomanageractor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65090CA2-82EE-4BBF-9D89-B3782515C389}|SistemskoProgramiranjeTreciProjekat.csproj|C:\\Users\\vukzi\\source\\repos\\SistemskoProgramiranjeTreciProjekat\\services\\logger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65090CA2-82EE-4BBF-9D89-B3782515C389}|SistemskoProgramiranjeTreciProjekat.csproj|solutionrelative:services\\logger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65090CA2-82EE-4BBF-9D89-B3782515C389}|SistemskoProgramiranjeTreciProjekat.csproj|C:\\Users\\vukzi\\source\\repos\\SistemskoProgramiranjeTreciProjekat\\services\\youtubeapiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65090CA2-82EE-4BBF-9D89-B3782515C389}|SistemskoProgramiranjeTreciProjekat.csproj|solutionrelative:services\\youtubeapiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65090CA2-82EE-4BBF-9D89-B3782515C389}|SistemskoProgramiranjeTreciProjekat.csproj|C:\\Users\\vukzi\\source\\repos\\SistemskoProgramiranjeTreciProjekat\\models\\analysisresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65090CA2-82EE-4BBF-9D89-B3782515C389}|SistemskoProgramiranjeTreciProjekat.csproj|solutionrelative:models\\analysisresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65090CA2-82EE-4BBF-9D89-B3782515C389}|SistemskoProgramiranjeTreciProjekat.csproj|C:\\Users\\vukzi\\source\\repos\\SistemskoProgramiranjeTreciProjekat\\models\\videostate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65090CA2-82EE-4BBF-9D89-B3782515C389}|SistemskoProgramiranjeTreciProjekat.csproj|solutionrelative:models\\videostate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65090CA2-82EE-4BBF-9D89-B3782515C389}|SistemskoProgramiranjeTreciProjekat.csproj|C:\\Users\\vukzi\\source\\repos\\SistemskoProgramiranjeTreciProjekat\\services\\nerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65090CA2-82EE-4BBF-9D89-B3782515C389}|SistemskoProgramiranjeTreciProjekat.csproj|solutionrelative:services\\nerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65090CA2-82EE-4BBF-9D89-B3782515C389}|SistemskoProgramiranjeTreciProjekat.csproj|C:\\Users\\vukzi\\source\\repos\\SistemskoProgramiranjeTreciProjekat\\services\\youtubepollingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65090CA2-82EE-4BBF-9D89-B3782515C389}|SistemskoProgramiranjeTreciProjekat.csproj|solutionrelative:services\\youtubepollingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65090CA2-82EE-4BBF-9D89-B3782515C389}|SistemskoProgramiranjeTreciProjekat.csproj|c:\\users\\vukzi\\source\\repos\\sistemskoprogramiranjetreciprojekat\\web\\httpserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65090CA2-82EE-4BBF-9D89-B3782515C389}|SistemskoProgramiranjeTreciProjekat.csproj|solutionrelative:web\\httpserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "HttpServer.cs",
+              "DocumentMoniker": "C:\\Users\\vukzi\\source\\repos\\SistemskoProgramiranjeTreciProjekat\\Web\\HttpServer.cs",
+              "RelativeDocumentMoniker": "Web\\HttpServer.cs",
+              "ToolTip": "C:\\Users\\vukzi\\source\\repos\\SistemskoProgramiranjeTreciProjekat\\Web\\HttpServer.cs",
+              "RelativeToolTip": "Web\\HttpServer.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-02T19:29:12.716Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "YoutubePollingService.cs",
+              "DocumentMoniker": "C:\\Users\\vukzi\\source\\repos\\SistemskoProgramiranjeTreciProjekat\\Services\\YoutubePollingService.cs",
+              "RelativeDocumentMoniker": "Services\\YoutubePollingService.cs",
+              "ToolTip": "C:\\Users\\vukzi\\source\\repos\\SistemskoProgramiranjeTreciProjekat\\Services\\YoutubePollingService.cs",
+              "RelativeToolTip": "Services\\YoutubePollingService.cs",
+              "ViewState": "AQIAABkAAAAAAAAAAAAgwAMAAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-02T19:23:28.088Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "NERService.cs",
+              "DocumentMoniker": "C:\\Users\\vukzi\\source\\repos\\SistemskoProgramiranjeTreciProjekat\\Services\\NERService.cs",
+              "RelativeDocumentMoniker": "Services\\NERService.cs",
+              "ToolTip": "C:\\Users\\vukzi\\source\\repos\\SistemskoProgramiranjeTreciProjekat\\Services\\NERService.cs",
+              "RelativeToolTip": "Services\\NERService.cs",
+              "ViewState": "AQIAABkAAAAAAAAAAAAgwAQAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-02T19:23:06.009Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "YoutubeApiClient.cs",
+              "DocumentMoniker": "C:\\Users\\vukzi\\source\\repos\\SistemskoProgramiranjeTreciProjekat\\Services\\YoutubeApiClient.cs",
+              "RelativeDocumentMoniker": "Services\\YoutubeApiClient.cs",
+              "ToolTip": "C:\\Users\\vukzi\\source\\repos\\SistemskoProgramiranjeTreciProjekat\\Services\\YoutubeApiClient.cs",
+              "RelativeToolTip": "Services\\YoutubeApiClient.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACoAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-02T19:22:25.922Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Logger.cs",
+              "DocumentMoniker": "C:\\Users\\vukzi\\source\\repos\\SistemskoProgramiranjeTreciProjekat\\Services\\Logger.cs",
+              "RelativeDocumentMoniker": "Services\\Logger.cs",
+              "ToolTip": "C:\\Users\\vukzi\\source\\repos\\SistemskoProgramiranjeTreciProjekat\\Services\\Logger.cs",
+              "RelativeToolTip": "Services\\Logger.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAAAnAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-02T19:22:07.821Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "VideoManagerActor.cs",
+              "DocumentMoniker": "C:\\Users\\vukzi\\source\\repos\\SistemskoProgramiranjeTreciProjekat\\Actors\\VideoManagerActor.cs",
+              "RelativeDocumentMoniker": "Actors\\VideoManagerActor.cs",
+              "ToolTip": "C:\\Users\\vukzi\\source\\repos\\SistemskoProgramiranjeTreciProjekat\\Actors\\VideoManagerActor.cs",
+              "RelativeToolTip": "Actors\\VideoManagerActor.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-02T19:21:47.766Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "VideoActor.cs",
+              "DocumentMoniker": "C:\\Users\\vukzi\\source\\repos\\SistemskoProgramiranjeTreciProjekat\\Actors\\VideoActor.cs",
+              "RelativeDocumentMoniker": "Actors\\VideoActor.cs",
+              "ToolTip": "C:\\Users\\vukzi\\source\\repos\\SistemskoProgramiranjeTreciProjekat\\Actors\\VideoActor.cs",
+              "RelativeToolTip": "Actors\\VideoActor.cs",
+              "ViewState": "AQIAABwAAAAAAAAAAAAgwBkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-02T19:21:29.971Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "VideoState.cs",
+              "DocumentMoniker": "C:\\Users\\vukzi\\source\\repos\\SistemskoProgramiranjeTreciProjekat\\Models\\VideoState.cs",
+              "RelativeDocumentMoniker": "Models\\VideoState.cs",
+              "ToolTip": "C:\\Users\\vukzi\\source\\repos\\SistemskoProgramiranjeTreciProjekat\\Models\\VideoState.cs",
+              "RelativeToolTip": "Models\\VideoState.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-02T19:21:13.566Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AnalysisResult.cs",
+              "DocumentMoniker": "C:\\Users\\vukzi\\source\\repos\\SistemskoProgramiranjeTreciProjekat\\Models\\AnalysisResult.cs",
+              "RelativeDocumentMoniker": "Models\\AnalysisResult.cs",
+              "ToolTip": "C:\\Users\\vukzi\\source\\repos\\SistemskoProgramiranjeTreciProjekat\\Models\\AnalysisResult.cs",
+              "RelativeToolTip": "Models\\AnalysisResult.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-02T19:19:58.278Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\vukzi\\source\\repos\\SistemskoProgramiranjeTreciProjekat\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\vukzi\\source\\repos\\SistemskoProgramiranjeTreciProjekat\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AQIAABoAAAAAAAAAAAAwwCwAAAA3AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-02T19:14:56.93Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
