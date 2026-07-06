@@ -1,5 +1,6 @@
 ﻿using Akka.Actor;
 using YoutubeNerServer.Models;
+using static YoutubeNerServer.Models.CommentMessage;
 
 namespace YoutubeNerServer.Actors;
 
@@ -15,7 +16,11 @@ public class VideoManagerActor : ReceiveActor
             var child = GetOrCreateVideoActor(msg.VideoId);
             child.Tell(msg);
         });
-
+        Receive<CommentBatchMessage>(msg =>
+        {
+            var videoActor = GetOrCreateVideoActor(msg.VideoId);
+            videoActor.Forward(msg);
+        });
         Receive<AnalyzeVideo>(msg =>
         {
             var child = GetOrCreateVideoActor(msg.VideoId);

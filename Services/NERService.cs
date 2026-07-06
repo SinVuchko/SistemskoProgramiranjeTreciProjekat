@@ -1,42 +1,37 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Linq;
-using YoutubeNerServer.Models;
 
 namespace YoutubeNerServer.Services;
 
 public class NERService
 {
-    public List<string> ExtractEntities(IEnumerable<string> comments)
+    public List<string> ExtractEntities(List<string> comments)
     {
-        var entities = new List<string>();
-        var fullText = string.Join(" ", comments);
+        var komentariSaEntitetima = new List<string>();
 
-        if (string.IsNullOrWhiteSpace(fullText))
-            return entities;
-
-        try
+        foreach (var comment in comments)
         {
+            if (string.IsNullOrWhiteSpace(comment)) continue;
 
-            var tokens = fullText.Split(new[] { ' ', '.', ',', '!', '?', '"', '\'' }, StringSplitOptions.RemoveEmptyEntries);
+            string[] words = comment.Split(new[] { ' ', '\t', '\n', '\r' }, StringSplitOptions.RemoveEmptyEntries);
 
-            var cleanTokens = tokens.Where(t => t.Length > 3 && char.IsUpper(t[0])).Distinct();
-
-            foreach (var token in cleanTokens)
+            bool imaEntitet = false;
+            foreach (string word in words)
             {
-                var cleanWord = token.Trim();
-
-                if (!entities.Contains(cleanWord))
+                if (word.Length > 1 && char.IsUpper(word[0]))
                 {
-                    entities.Add(cleanWord);
+                    imaEntitet = true;
+                    break;
                 }
             }
-        }
-        catch (Exception ex)
-        {
-            Logger.Log($"[NER GREŠKA] Došlo je do greške prilikom ekstrakcije entiteta: {ex.Message}");
+
+            if (imaEntitet)
+            {
+                komentariSaEntitetima.Add(comment);
+            }
         }
 
-        return entities;
+        return komentariSaEntitetima;
     }
 }

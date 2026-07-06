@@ -60,7 +60,7 @@ class Program
         polling.Start();
         Console.WriteLine("Rx polling started...");
 
-        var server = new HttpServer(manager);
+        var server = new HttpServer(manager,polling);
         var serverTask = server.StartAsync();
 
         Console.WriteLine("Server started: http://localhost:5050");

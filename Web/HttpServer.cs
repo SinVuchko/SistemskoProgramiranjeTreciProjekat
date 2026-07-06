@@ -1,6 +1,8 @@
 ﻿using Akka.Actor;
 using System.Net;
 using System.Text;
+using System.Text.Json;
+using System.Web;
 using YoutubeNerServer.Models;
 using YoutubeNerServer.Services;
 
@@ -10,11 +12,13 @@ public class HttpServer
 {
     private readonly HttpListener _listener = new();
     private readonly IActorRef _manager;
+    private readonly YoutubePollingService _pollingService;
 
-    public HttpServer(IActorRef manager)
+    public HttpServer(IActorRef manager, YoutubePollingService pollingService)
     {
         _manager = manager;
         _listener.Prefixes.Add("http://localhost:5050/");
+        _pollingService = pollingService;
     }
 
     public async Task StartAsync()
@@ -26,47 +30,55 @@ public class HttpServer
         while (true)
         {
             var context = await _listener.GetContextAsync();
-            _ = Task.Run(() => HandleRequest(context));
+            _ = Task.Run(() => HandleRequestAsync(context));
         }
     }
 
-    private async Task HandleRequest(HttpListenerContext context)
+    private async Task HandleRequestAsync(HttpListenerContext context)
     {
-        var requestId = Guid.NewGuid().ToString().Substring(0, 8);
-        var videoId = context.Request.QueryString["id"];
+        string requestId = Guid.NewGuid().ToString().Substring(0, 8);
+        var response = context.Response;
 
         try
         {
-            Logger.Log($"[{requestId}] Primljen zahtev za Video ID: '{videoId}' sa adrese: {context.Request.RemoteEndPoint}");
+            var query = HttpUtility.ParseQueryString(context.Request.Url.Query);
+            string videoId = query["id"];
 
             if (string.IsNullOrWhiteSpace(videoId))
             {
                 Logger.Log($"[{requestId}] Greška pri obradi: Prosleđen je prazan ili nevalidan Video ID.");
-                context.Response.StatusCode = 400;
-                context.Response.Close();
+                SendResponse(response, HttpStatusCode.BadRequest, new { Error = "Missing or invalid 'id' parameter." });
                 return;
             }
 
-            var result = await _manager.Ask<AnalysisResult>(new AnalyzeVideo(videoId));
+            Logger.Log($"[{requestId}] Primljen zahtev za Video ID: '{videoId}' sa adrese: {context.Request.RemoteEndPoint}");
 
-            var json = System.Text.Json.JsonSerializer.Serialize(result);
-            var buffer = Encoding.UTF8.GetBytes(json);
+            // --- SADA OVO RADI JER SMO UBACILI POLjE ---
+            _pollingService.AddVideoId(videoId);
 
-            context.Response.ContentType = "application/json";
-            context.Response.ContentLength64 = buffer.Length;
+            // Pitamo Akka aktora za trenutnu analizu (vraća cele komentare kako smo podesili)
+            var result = await _manager.Ask<AnalysisResult>(new AnalyzeVideo(videoId), TimeSpan.FromSeconds(5));
 
-            await context.Response.OutputStream.WriteAsync(buffer);
-            context.Response.Close();
-
-            Logger.Log($"[{requestId}] Zahtev uspešno obrađen. Vraćeno {result.CommentCount} komentara i {result.Entities.Count} entiteta za Video ID: {videoId}");
+            Logger.Log($"[{requestId}] Zahtev uspešno obrađen. Vraćeno {result.CommentCount} komentara za Video ID: {videoId}");
+            SendResponse(response, HttpStatusCode.OK, result);
         }
         catch (Exception ex)
         {
-            Logger.Log($"[{requestId}] KRITIČNA GREŠKA tokom obrade zahteva za Video ID '{videoId}': {ex.Message}");
-            Console.WriteLine($"[HTTP ERROR] {ex.Message}");
-
-            context.Response.StatusCode = 500;
-            context.Response.Close();
+            Logger.Log($"[{requestId}] Interna greška: {ex.Message}");
+            SendResponse(response, HttpStatusCode.InternalServerError, new { Error = "Internal server error." });
         }
+    }
+
+    private void SendResponse(HttpListenerResponse response, HttpStatusCode status, object data)
+    {
+        response.StatusCode = (int)status;
+        response.ContentType = "application/json";
+
+        string json = JsonSerializer.Serialize(data);
+        byte[] buffer = Encoding.UTF8.GetBytes(json);
+
+        response.ContentLength64 = buffer.Length;
+        using var output = response.OutputStream;
+        output.Write(buffer, 0, buffer.Length);
     }
 }
